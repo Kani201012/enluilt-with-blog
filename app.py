@@ -402,11 +402,11 @@ def get_theme_css():
     /* Detail View */
     .detail-view {{ display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }}
     
-    /* BLOG STYLES (NEW) */
-    .blog-badge { background: var(--s); color: white; padding: 0.3rem 0.8rem; border-radius: 50px; font-size: 0.75rem; text-transform: uppercase; font-weight: bold; width: fit-content; margin-bottom: 1rem; display:inline-block; }
-    .article-content ul { padding-left: 1.5rem; margin-bottom: 1.5rem; }
-    .article-content li { margin-bottom: 0.5rem; }
-    .article-content p { margin-bottom: 1.5rem; font-size: 1.1rem; opacity: 0.9; line-height: 1.8; }
+    /* BLOG STYLES (NEW) - FIXED BRACES */
+    .blog-badge {{ background: var(--s); color: white; padding: 0.3rem 0.8rem; border-radius: 50px; font-size: 0.75rem; text-transform: uppercase; font-weight: bold; width: fit-content; margin-bottom: 1rem; display:inline-block; }}
+    .article-content ul {{ padding-left: 1.5rem; margin-bottom: 1.5rem; }}
+    .article-content li {{ margin-bottom: 0.5rem; }}
+    .article-content p {{ margin-bottom: 1.5rem; font-size: 1.1rem; opacity: 0.9; line-height: 1.8; }}
     
     {anim_css}
     
